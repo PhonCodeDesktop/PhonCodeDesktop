@@ -1,28 +1,20 @@
-### About
-
-Frontend-focused developer building clean web interfaces, interactive tools, and practical software projects. Always learning by shipping real code and refining fundamentals.
-
----
-
-### Core Stack & Tools
-
-**Frontend & Web**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
-
-**Workflow & Environments**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-
----
-
-### GitHub Overview
-
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PhonCodeDesktop&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhonCodeDesktop&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="Top Languages" />
+
+### Tech Stack & Tools
+
+<img src="https://skillicons.dev/icons?i=html,css,js,vscode,git,github,arch,linux,windows&perline=9&theme=dark" alt="Tech Stack" />
+
+---
+
+### GitHub Activity & Stats
+
+<img src="https://ghchart.rshah.org/39d353/PhonCodeDesktop" alt="Contribution Graph" width="85%" />
+
+<p>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=PhonCodeDesktop&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhonCodeDesktop&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" alt="Top Languages" />
+</p>
+
+<img height="175" src="https://streak-stats.demolab.com?user=PhonCodeDesktop&theme=tokyonight&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+
 </div>
