@@ -1,20 +1,20 @@
-
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,vscode,git,github,arch,linux,windows&perline=9&theme=dark" alt="Skill Icons" />
-</div>
 
+### Tech Stack & Tools
+
+<img src="https://skillicons.dev/icons?i=html,css,js,vscode,git,github,arch,linux,windows&perline=9&theme=dark" alt="Tech Stack" />
 
 ---
 
-<div align="center">
-  <img src="https://ghchart.rshah.org/00f0ff/PhonCodeDesktop" alt="Gráfico de contribuciones de PhonCodeDesktop" />
+### GitHub Activity & Stats
+
+<img src="https://ghchart.rshah.org/00f0ff/PhonCodeDesktop" alt="Contribution Graph" width="85%" />
+
+<p>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=PhonCodeDesktop&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhonCodeDesktop&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9" alt="Top Languages" />
+</p>
+
+<img height="175" src="https://streak-stats.demolab.com?user=PhonCodeDesktop&theme=tokyonight&hide_border=true&background=0d1117&ring=00f0ff&fire=00f0ff&currStreakLabel=00f0ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+
 </div>
-
-<br/>
-
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=PhonCodeDesktop&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff" alt="GitHub Stats" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhonCodeDesktop&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff" alt="Top Languages" />
-</div>
-
----
